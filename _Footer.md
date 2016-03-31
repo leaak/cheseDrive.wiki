@@ -1,1 +1,1 @@
-[sds  Software Design Specification](https://github.com/leaak/cheseDrive/wiki/SDS---Software-Design-Specification)
+[sds  Software Design Specification](https://github.com/chavayut/se-class/blob/master/ideas/2016/%D7%98%D7%A8%D7%9E%D7%A4%D7%99%D7%9D-SDS.docx)
