@@ -1,1 +1,1 @@
-[sds](https://github.com/leaak/cheseDrive/wiki/SDS---Software-Design-Specification)
+[sds  Software Design Specification](https://github.com/leaak/cheseDrive/wiki/SDS---Software-Design-Specification)
