@@ -1,4 +1,4 @@
-מפרט דרישות תוכנה  - SDS
+![תמונה](ftp://dan:dan@ftp.tbsi.co.il/)מפרט דרישות תוכנה  - SDS
 מידע כללי
 Tremp	Project Name
 הצעת פרויקט, תוכנית פיתוח ,דרישות, מערכת, חוזה, קישורים נוספים	Connect document
