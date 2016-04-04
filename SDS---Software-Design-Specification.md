@@ -35,7 +35,7 @@ Angular, Bootstrap, MVC.
 <h5>
 <a href="https://docs.google.com/document/d/1eml5Q6iscQQ12bsApfq-FOviZACvoN1yfjRcZrgwqfk/edit?usp=docs_home"><font color="red"> Deployment Diagram</font></a>
 <h5>
-<a href="https://github.com/elkana-d/geTremp/wiki/Class-diagram-&-CRC-cards">Class diagram & CRC cards</a>
+<a href="https://github.com/leaak/cheseDrive/wiki/CLASS-DIAGRAM">Class diagram & CRC cards</a>
 <h5>
 <a href="https://drive.google.com/file/d/0B6sa6axd_3TcTWNFZFVVLWRSenc/view?usp=sharing">Sequence Diagrams</a>
 <h5>
