@@ -1,8 +1,5 @@
 # הקמת תשתיות –ZFR
 
-<h2>Welcome to the ZFR work!<h2/>
-
-<img src="http://31.168.230.11/flix/buffer/thumbs/flx_4075949_3049100_AcustomImage.jpg" alt="Mountain View" style="width:304px;height:228px">
 <h3>Assignment<h3/>
 This document describes how to develop which is required to continue the project. Zero Feature Release - Focuses on the administrative organization and infrastructure without product supply. iteration 0 - ZFR contain:
 <br><br>
