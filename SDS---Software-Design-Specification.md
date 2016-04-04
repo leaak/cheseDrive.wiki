@@ -35,13 +35,11 @@ Angular, Bootstrap, MVC.
 <h5>
 <a href="https://docs.google.com/document/d/1eml5Q6iscQQ12bsApfq-FOviZACvoN1yfjRcZrgwqfk/edit?usp=docs_home"><font color="red"> Deployment Diagram</font></a>
 <h5>
-<a href="https://github.com/leaak/cheseDrive/wiki/CLASS-DIAGRAM">Class diagram & CRC cards</a>
+<a href="https://github.com/leaak/cheseDrive/wiki/CLASS-DIAGRAM">Class diagram</a>
 <h5>
 <a href="https://drive.google.com/file/d/0B6sa6axd_3TcTWNFZFVVLWRSenc/view?usp=sharing">Sequence Diagrams</a>
 <h5>
-<a href="https://drive.google.com/file/d/0B6sa6axd_3TcbFk4YW1jeXdyZkE/view?usp=sharing">Persistence</a>
-<h5>
-<a href="https://drive.google.com/file/d/0B6sa6axd_3TcTjk4Z3ctUk0xc2s/view?usp=sharing">Persistence2 NEW_FIXING</a>
+<a href="https://drive.google.com/file/d/0B6sa6axd_3TcTjk4Z3ctUk0xc2s/view?usp=sharing">Persistence</a>
 <h5>
 <a href="https://docs.google.com/document/d/1QcY9A3KDAO100zJvGpMduKzrKefWpGO6QCb5NjfeBAU/edit?usp=sharing">Non-Functional Requirements</a>
 <h5>
