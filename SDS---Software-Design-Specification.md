@@ -30,7 +30,6 @@
 חומרה ותוכנה:
 האפליקציה בנויה ברמה גבוהה תוך שימוש בטכנולוגיות מתקדמות ביותר כמו :
 Angular, Bootstrap, MVC.
-<img src="http://img.mako.co.il/2012/05/08/ride_g.jpg" alt="Mountain View" style="width:304px;height:228px">
 <br>
 <b/>
 <h5>
