@@ -48,7 +48,7 @@
   <tr>
 
     <td><h5>Class Name<h5/></td>
-    <td><h5>Find_tremp<h5/></td>
+    <td><h5>Find_Ride<h5/></td>
     
   </tr>
   <tr>
@@ -114,7 +114,7 @@
   <tr>
 
 
-    <td>Offers a Tremp</td>
+    <td>Offers a Ride</td>
     <td>Text_Inputs,Database</td>
     
   </tr>
