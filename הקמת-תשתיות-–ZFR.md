@@ -13,12 +13,12 @@ This document describes how to develop which is required to continue the project
 
 Table of Properties associated with, would be preferred and appreciated Resources to this list are mostly user stories we insert the properties in Task github
 
-<a href="https://github.com/elkana-d/ZFR/issues">Product Backlog</a> 
+<a href=""</a> 
 
 Visual panel that will help see the status of tasks while working on there Use cases and user stories, as well as infrastructure and required preparations currently known
 
 
-<a href="https://huboard.com/elkana-d/ZFR#/milestones">TB</a> 
+<a href="">TB</a> 
 
 
 <h3>Version Control<h3/>
@@ -27,22 +27,22 @@ Visual panel that will help see the status of tasks while working on there Use c
 <h3>User Manual && Developer guide<h3/>
 
 
-<a href="https://github.com/elkana-d/geTremp/wiki/User-Manual">User Manual </a> <br>
-<a href="https://github.com/elkana-d/geTremp/wiki/Developer-guide">Developer guide</a> 
+<a href="">User Manual </a> <br>
+<a href="">Developer guide</a> 
 
 
 
 
 <h3>Next iter - ZFR<h3/>
 
-<a href="https://github.com/elkana-d/ZFR/issues">Huboard\iter1- ZFR</a> 
+<a href="">Huboard\iter1- ZFR</a> 
 
 
 
 
 <h3>Prototype<h3/>
 
-<a href="https://github.com/elkana-d/ZFR/issues">geTremp prototype version</a> 
+<a href="">geTremp prototype version</a> 
 
 <h3>Task planning for next round<h3/>
 
