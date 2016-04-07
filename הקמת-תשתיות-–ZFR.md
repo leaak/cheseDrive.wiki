@@ -50,7 +50,7 @@ In the next round we will complete those following tasks:
 
 | #        | title | description |
 | -------- |:-------:| :---------:|
-| 1 | Write initial version of geTremp | Create initial environment for the user |
+| 1 | Write initial version of cheseDrive| Create initial environment for the user |
 | 2 | Upload the first version on the web | Uploading initial version of the application to app engine web |
 | 3 | Adding user to be a costumer	      |    after registration - adding user to the clients DataBase  |
 | 4 | Database | building the database and its access functions |
