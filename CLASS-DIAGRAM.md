@@ -60,7 +60,7 @@
   <tr>
 
 
-    <td>Know All Tremps</td>
+    <td>Know All Ride</td>
     <td>Database</td>
     
   </tr>
@@ -68,23 +68,23 @@
   <tr>
 
 
-    <td>Know User Offers Tremp Name</td>
+    <td>Know User Offers Driver Name</td>
     <td>Database</td>
     
   </tr>
   <tr>
-    <td>Know User Offers Tremp Phone</td>
+    <td>Know User Offers Driver Phone</td>
     <td>Database</td>		
 
   </tr>
 
   <tr>
-    <td>Know User Offers Tremp Time</td>
+    <td>Know User Offers Ride Time</td>
     <td>Database </td>		
   </tr>
 
  <tr>
-    <td>Know User Offers Tremp City </td>
+    <td>Know User Offers Driver City </td>
     <td>Database </td>		
   </tr>
 
@@ -122,12 +122,12 @@
   <tr>
 
 
-    <td>Drop Tremp</td>
+    <td>Drop Rides</td>
     <td>Text_Inputs,Database</td>
     
   </tr>
   <tr>
-    <td>Find Tremp</td>
+    <td>Find Ride</td>
     <td>Text_Inputs,Database</td>		
 
   </tr>
