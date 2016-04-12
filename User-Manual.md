@@ -1,7 +1,7 @@
 ## User manual
 The application allows you to find tremp easily and fast 
 
-## How to get geTremp
+## How to get cheseDrive
 You can easily download the application from google play or from the appstore
 Using geTremp
 <br> Firstly, for using the user must to register, for signing the user need enter:
