@@ -2,7 +2,12 @@
 In the code page you can find a download link to zip file that contain all the application files.
 
 ## Project code
-The code is managed on 'github', and written the following languages: 
+The code is managed on 'github', and written the following languages:
+<br>	
+Server Side
+<br>
+•	MVC
+ 
 <br>
 •	C#
 <br>
