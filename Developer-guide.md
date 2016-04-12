@@ -7,11 +7,12 @@ The code is managed on 'github', and written the following languages:
 Server Side
 <br>
 •	MVC
- 
 <br>
+Client Side
+<br>
+•	Angular		
+<br>	  
 •	C#
-<br>
-•	CSS
 <br>
 •	HTML
 <br>
