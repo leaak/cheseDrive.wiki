@@ -31,7 +31,7 @@ Visual panel that will help see the status of tasks while working on there Use c
 
 
 <a href="https://github.com/leaak/cheseDrive/wiki/User-Manual">User Manual </a> <br>
-<a href="">Developer guide</a> 
+<a href="https://github.com/leaak/cheseDrive/wiki/Developer-guide">Developer guide</a> 
 
 
 
