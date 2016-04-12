@@ -18,8 +18,3 @@ The second function is for the driver this function allows the user to add new d
 
 ## How to report a bug
 the user can use the option "contact us" and tell us about bugs and optimization tips.
-## User manual
-The application allows you to find drive easily and fast 
-
-## How to report a bug
-the user can use the option "contact us" and tell us about bugs and optimization tips.
