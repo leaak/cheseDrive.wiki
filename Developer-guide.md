@@ -5,10 +5,12 @@ In the code page you can find a download link to zip file that contain all the a
 The code is managed on 'github', and written the following languages:
 <br>	
 Server Side
+
 <br>
 •	MVC
 <br>
 Client Side
+
 <br>
 •	Angular		
 <br>	  
