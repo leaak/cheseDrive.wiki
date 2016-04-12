@@ -1,5 +1,7 @@
 # הקמת תשתיות –ZFR
 
+<img src="http://cdn.thewire.com/media/old_wire/img/upload/2012/06/15/shutterstock_23165851/original.jpg" style="width:304px;height:228px">
+
 <h3>Assignment<h3/>
 This document describes how to develop which is required to continue the project. Zero Feature Release - Focuses on the administrative organization and infrastructure without product supply. iteration 0 - ZFR contain:
 <br><br>
