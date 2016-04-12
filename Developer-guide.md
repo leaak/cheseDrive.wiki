@@ -35,7 +35,6 @@ Bootstrap
 Google Maps
 <br>Java Script<br\>
 
-MODELS folder - Definitions database models
 
 
 ##Checking 
