@@ -4,19 +4,15 @@ In the code page you can find a download link to zip file that contain all the a
 ## Project code
 The code is managed on 'github', and written the following languages:
 <br>	
-Server Side
-
+Server:
 <br>
 •	MVC
 <br>
-Client Side
-
+Client:
 <br>
 •	Angular		
 <br>	  
 •	C#
-<br>
-•	HTML
 <br>
 
 
