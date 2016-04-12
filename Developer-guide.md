@@ -4,20 +4,19 @@ In the code page you can find a download link to zip file that contain all the a
 ## Project code
 The code is managed on 'github', and written the following languages: 
 <br>
-•	Python
+•	C#
 <br>
 •	CSS
 <br>
 •	HTML
 <br>
-•	App Engine
-<br>
+
 
 
 ##License 
 This code is open-source, under the copy-rights "Azrieli - Jerusalem Collage of Engineering".
 
-Copyright (c) 2015, geTremp
+Copyright (c) 2016, chseDrive
 All rights reserved.
 <br>The BSD 2-Clause License <br/>
 >Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
@@ -34,12 +33,6 @@ Pages
 LIB folder - third-party libraries
 MODELS folder - Definitions database models
 
-##Compilation & Running 
-In order to compile this project-code you will need to install:
-<br>
-1. 'Python' - https://www.python.org/<br>
-2. 'PyCharm' - smart code editor - https://www.jetbrains.com/pycharm/
-<br/>Compile, build and run.
 
 ##Checking 
 ##New version
