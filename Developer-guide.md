@@ -11,7 +11,6 @@ Server:
 Client:
 <br>
 •	Angular		
-
 • C#
 
 
