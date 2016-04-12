@@ -30,7 +30,7 @@ Visual panel that will help see the status of tasks while working on there Use c
 <h3>User Manual && Developer guide<h3/>
 
 
-<a href="">User Manual </a> <br>
+<a href="https://github.com/leaak/cheseDrive/wiki/User-Manual">User Manual </a> <br>
 <a href="">Developer guide</a> 
 
 
