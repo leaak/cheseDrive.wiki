@@ -7,7 +7,10 @@ This document describes how to develop which is required to continue the project
 <br><br>
 •List of User Stories sorted by customer needs and divided by rounds.
 <br><br>
-•Exploring the necessary development tools: a. Display Prototype b. Start using the version control system c. Preliminary documentation<br><br>
+•Exploring the necessary development tools: 
+a. Display Prototype 
+b. Start using the version control system 
+c. Preliminary documentation<br><br>
 •The first round design method Scram.
 
 
