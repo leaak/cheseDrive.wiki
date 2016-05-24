@@ -1,8 +1,8 @@
 ### In this Iteration we work on the part of "travel suggestion"
 
+
 <img src="http://www.myg.co.il/uploads/phpHd46VR.png">
 
-<img src="http://www.myg.co.il/uploads/phpqwJctS.jpg">
 
 First of all the user have to login to the system , the login screen will be on other Iteration
 
