@@ -4,7 +4,7 @@
 <img src="http://www.myg.co.il/uploads/phpHd46VR.png">
 
 
-<img src="http://www.myg.co.il/uploads/phpzc7PnU.png">
+<img src="http://www.myg.co.il/uploads/php2UE0M2.png">
 
 
 First of all the user have to login to the system , the login screen will be on other Iteration
