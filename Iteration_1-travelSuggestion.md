@@ -11,7 +11,7 @@ when someone want to suggest a travel he have to fill some fields:
 * what is the starting station
 * what is the ending station
 (google maps displays the route)
-* when will he go out from the starting station
+* The leaving time. 
 * click on button "add a travel"
 
 the travel is added to travels list and it is displayed for all the users
