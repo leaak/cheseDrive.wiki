@@ -36,12 +36,10 @@ the travel is added to travels list and it is displayed for all the users
 * Chava Y
 * Efrat W
 
-Scrum Master:
-
+**Scrum Master:**
 Lea A
 
-Product Owner:
-
+**Product Owner:**
 Rivki R
 
 huboard befor Iteration:
