@@ -1,11 +1,11 @@
 
-Iteration_1 travelSuggestion
+### Iteration_1 travelSuggestion
 ***
 
 
 
 
-### In this Iteration we work on the part of "travel suggestion"
+In this Iteration we work on the part of "travel suggestion"
 
 
 <img src="http://www.myg.co.il/uploads/phpHd46VR.png">
