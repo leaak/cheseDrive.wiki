@@ -37,16 +37,18 @@ the travel is added to travels list and it is displayed for all the users
 * Efrat W
 
 **Scrum Master:**
+
 Lea A
 
 **Product Owner:**
+
 Rivki R
 
-huboard befor Iteration:
+**Huboard befor Iteration:**
 
 <img src="http://www.myg.co.il/uploads/phpBwCIRk.png">
 
 
-huboard after Iteration:
+**Huboard after Iteration:**
 
 <img src="http://www.myg.co.il/uploads/phpkYK1EO.png">
