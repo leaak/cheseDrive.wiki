@@ -28,7 +28,7 @@ when someone want to suggest a travel he have to fill some fields:
 
 the travel is added to travels list and it is displayed for all the users
 
-### TEAM
+ **Team**:
 
 * Rivki R
 * Lea A
@@ -36,15 +36,18 @@ the travel is added to travels list and it is displayed for all the users
 * Chava Y
 * Efrat W
 
+
 **Scrum Master:**
 
 Lea A
 
 **Product Owner:**
 
+
 Rivki R
 
 **Huboard befor Iteration:**
+
 
 <img src="http://www.myg.co.il/uploads/phpBwCIRk.png">
 
