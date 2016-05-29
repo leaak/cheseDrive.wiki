@@ -20,3 +20,12 @@ when someone want to suggest a travel he have to fill some fields:
 * click on button "add a travel"
 
 the travel is added to travels list and it is displayed for all the users
+
+huboard befor Iteration:
+
+<img src="http://www.myg.co.il/uploads/phpBwCIRk.png">
+
+
+huboard after Iteration:
+
+<img src="http://www.myg.co.il/uploads/phpkYK1EO.png">
