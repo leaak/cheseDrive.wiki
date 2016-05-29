@@ -11,7 +11,7 @@ In this Iteration we work on the part of "travel suggestion"
 <img src="http://www.myg.co.il/uploads/phpHd46VR.png">
 
 
-**The xml data base:**
+**The XML DataBase:**
 
 <img src="http://www.myg.co.il/uploads/php2UE0M2.png">
 
@@ -27,6 +27,22 @@ when someone want to suggest a travel he have to fill some fields:
 * click on button "add a travel"
 
 the travel is added to travels list and it is displayed for all the users
+
+### TEAM
+
+* Rivki R
+* Lea A
+* Sara K
+* Chava Y
+* Efrat W
+
+Scrum Master:
+
+Lea A
+
+Product Owner:
+
+Rivki R
 
 huboard befor Iteration:
 
