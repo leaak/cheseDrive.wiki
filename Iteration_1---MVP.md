@@ -5,28 +5,18 @@
 
 
 
-In this Iteration we orginaze 
-
-
-<img src="http://www.myg.co.il/uploads/phpHd46VR.png">
-
-
-**The XML DataBase:**
-
-<img src="http://www.myg.co.il/uploads/php2UE0M2.png">
-
+In this Iteration we orginize 
 
 First of all the user have to login to the system , the login screen will be on other Iteration
 
 when someone want to suggest a travel he have to fill some fields:
 
-* what is the starting station
-* what is the ending station
-(google maps displays the route)
-* The leaving time. 
+* Login to the system and personal details.
+* Suggest a travel
+* Ask a travel 
 * click on button "add a travel"
 
-the travel is added to travels list and it is displayed for all the users
+
 
  **Team**:
 
