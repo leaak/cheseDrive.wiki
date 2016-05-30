@@ -5,11 +5,9 @@
 
 
 
-In this Iteration we orginize 
+This Iteration connects for each issue Iteration that we will work on it 
 
-First of all the user have to login to the system , the login screen will be on other Iteration
-
-when someone want to suggest a travel he have to fill some fields:
+4 main screens:
 
 * Login to the system and personal details.
 * Suggest a travel
