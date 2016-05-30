@@ -1,1 +1,60 @@
-hj
+
+### Iteration_1 - MVP
+***
+
+
+
+
+In this Iteration we orginaze 
+
+
+<img src="http://www.myg.co.il/uploads/phpHd46VR.png">
+
+
+**The XML DataBase:**
+
+<img src="http://www.myg.co.il/uploads/php2UE0M2.png">
+
+
+First of all the user have to login to the system , the login screen will be on other Iteration
+
+when someone want to suggest a travel he have to fill some fields:
+
+* what is the starting station
+* what is the ending station
+(google maps displays the route)
+* The leaving time. 
+* click on button "add a travel"
+
+the travel is added to travels list and it is displayed for all the users
+
+ **Team**:
+
+* Rivki R
+* Lea A
+* Sara K
+* Chava Y
+* Efrat W
+
+
+**Scrum Master:**
+
+Lea A
+
+**Product Owner:**
+
+
+Rivki R
+
+
+[Huboard](https://huboard.com/leaak/cheseDrive#)
+
+**Huboard befor Iteration:**
+
+
+<img src="http://www.myg.co.il/uploads/phpBwCIRk.png">
+
+
+**Huboard after Iteration:**
+
+<img src="http://www.myg.co.il/uploads/phpkYK1EO.png">
