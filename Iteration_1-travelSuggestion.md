@@ -77,4 +77,4 @@ On this iteration we write the part of suggest a travel using: model, view and c
 
 **Next iteration:**
 
-[Ask for travel](https://github.com/leaak/cheseDrive/wiki/Iteration_2-AskForTravel)
+[Iteration_2 - Ask for travel](https://github.com/leaak/cheseDrive/wiki/Iteration_2-AskForTravel)
