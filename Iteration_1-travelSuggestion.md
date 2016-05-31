@@ -58,3 +58,16 @@ Rivki R
 **Huboard after Iteration:**
 
 <img src="http://www.myg.co.il/uploads/phpkYK1EO.png">
+
+**Implmentation:**
+
+On this iteration we write the part of suggest a travel using: model, view and controller layers
+
+
+**Acomplished points:**
+
+* suggest travel table - DB: 5 points
+* suggest travel view layer: 10 points
+* suggest travel controller layer: 15 points
+* suggest travel model layer: 5 points
+
