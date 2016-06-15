@@ -39,7 +39,7 @@ The posts of relevant travels are displayed
 
 **Scrum Master:**
 
-Lea A
+Sara K
 
 **Product Owner:**
 
