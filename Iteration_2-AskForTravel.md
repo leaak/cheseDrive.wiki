@@ -44,7 +44,7 @@ Sara K
 **Product Owner:**
 
 
-Rivki R
+Efrat W
 
 
 [Huboard](https://huboard.com/leaak/cheseDrive#)
