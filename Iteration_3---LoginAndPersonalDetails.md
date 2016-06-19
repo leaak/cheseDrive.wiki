@@ -3,18 +3,15 @@
 ***
 
 
-
-
 In this Iteration we work on the part of "Login And Personal Details"
 each user that enter to the system his detail storage on DB: name, password, email and phone number for sending sms,
 in personal detail screen the detail of the user are displayed there, the entering to the system is with password.
 
 
 
-
 **The XML DataBase:**
 
-<img src="http://www.myg.co.il/uploads/php2UE0M2.png">
+<img src="http://www.myg.co.il/uploads/phpTwaZb9.png">
 
 
 First of all the user have to login to the system,
@@ -25,7 +22,9 @@ if this is the first entry the user has to fill some field:
 * password
 so, the user in the system and he can to ask/suggest travel
 
-if this user have already entered to the system, he has to fill two fields: name and password
+if this user have already entered to the system, he has to fill one field: password, 
+because of the fact that this application is for smartPhones, each user enter to this app from his own smart phone,
+the app remember his name, so that to enter the user has to fill only password.   
 
 
  **Team**:
