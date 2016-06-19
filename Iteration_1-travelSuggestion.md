@@ -63,7 +63,7 @@ Rivki R
 **Implmentation:**
 
 On this iteration we write the part of suggest a travel using: model, view and controller layers
-create the xml DB, write queries to insert data into the DB, write client side in javascript language - treat in button evevnts.
+create the xml DB, write queries to insert data into the DB, write client side in javascript language - treat in button evevnts, we used google maps that signs the route of the travel.
 
 
 
