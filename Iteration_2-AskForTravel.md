@@ -61,6 +61,7 @@ Efrat W
 **Implmentation:**
 
 On this iteration we write the part of ask a travel using: model, view and controller layers
+create the xml DB, write queries to insert data into the DB, write client side in javascript language - treat in button evevnts.
 
 
 **Acomplished points:**
@@ -70,10 +71,11 @@ On this iteration we write the part of ask a travel using: model, view and contr
 * Ask travel controller layer: 15 points
 * Ask travel model layer: 5 points
 
-
+**Tests**
+we tested the senarios that there are suggestions and we ask for travel that exists - the suggestion responsed from the request. we also tested that if there is no suggest that match to the asking, the system displys: "there is no match" 
 
 
 
 **Next iteration:**
 
-[Iteration_3 - Ask for travel](https://github.com/leaak/cheseDrive/wiki/Iteration_2-AskForTravel)
+[Iteration_3 - LoginAnd PersonalDetails](https://github.com/leaak/cheseDrive/wiki/Iteration_2-AskForTravel)
