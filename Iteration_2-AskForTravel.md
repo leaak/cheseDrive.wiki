@@ -48,20 +48,11 @@ Efrat W
 
 [Huboard](https://huboard.com/leaak/cheseDrive#)
 
-**Huboard befor Iteration:**
-
-
-<img src="http://www.myg.co.il/uploads/phpBwCIRk.png">
-
-
-**Huboard after Iteration:**
-
-<img src="http://www.myg.co.il/uploads/phpkYK1EO.png">
 
 **Implmentation:**
 
 On this iteration we write the part of ask a travel using: model, view and controller layers
-create the xml DB, write queries to insert data into the DB, write client side in javascript language - treat in button evevnts.
+create the xml DB, write queries to insert data into the DB, write client side in javascript language - treat in button evevnts, when someone ask travel, he gets all the travels that pass through his location, this is done with google drive.
 
 
 **Acomplished points:**
