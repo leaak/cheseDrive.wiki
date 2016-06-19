@@ -20,4 +20,4 @@ automaticly by abstruct design for a better "look and feel" design for the users
 ***
 
 <h3> Project Presentation </h3>
-[Project Summery](https://www.dropbox.com/s/chlgy2ddt2b6sxm/%D7%9E%D7%A6%D7%92%D7%AA1.pptx?dl=0)
+
