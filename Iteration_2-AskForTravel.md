@@ -72,6 +72,7 @@ create the xml DB, write queries to insert data into the DB, write client side i
 * Ask travel model layer: 5 points
 
 **Tests**
+
 we tested the senarios that there are suggestions and we ask for travel that exists - the suggestion responsed from the request. we also tested that if there is no suggest that match to the asking, the system displys: "there is no match" 
 
 
