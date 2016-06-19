@@ -1,14 +1,15 @@
 
-### Iteration_2 Ask For Travel
+### Iteration_2 Login And Personal Details
 ***
 
 
 
 
-In this Iteration we work on the part of "ask for travel"
+In this Iteration we work on the part of "Login And Personal Details"
+each user that enter to the system his detail storage on DB: name, password, email and phone number for sending sms,
+in personal detail screen the detail of the user are displayed there, the entering to the system is with password.
 
 
-<img src="http://www.myg.co.il/uploads/phpHd46VR.png">
 
 
 **The XML DataBase:**
@@ -16,17 +17,16 @@ In this Iteration we work on the part of "ask for travel"
 <img src="http://www.myg.co.il/uploads/php2UE0M2.png">
 
 
-First of all the user have to login to the system , the login screen will be on other Iteration
+First of all the user have to login to the system,
+if this is the first entry the user has to fill some field: 
+* name
+* email
+* phone number
+* password
+so, the user in the system and he can to ask/suggest travel
 
-When someone want to ask for a travel he has to fill some fields:
+if this user have already entered to the system, he has to fill two fields: name and password
 
-* what is the starting station
-* what is the ending station
-(google maps displays the route)
-* The leaving time. 
-* click on button "ask a travel"
-
-The posts of relevant travels are displayed
 
  **Team**:
 
@@ -49,15 +49,7 @@ Chava Y
 
 [Huboard](https://huboard.com/leaak/cheseDrive#)
 
-**Huboard befor Iteration:**
 
-
-<img src="http://www.myg.co.il/uploads/phpBwCIRk.png">
-
-
-**Huboard after Iteration:**
-
-<img src="http://www.myg.co.il/uploads/phpkYK1EO.png">
 
 **Implmentation:**
 
@@ -70,6 +62,7 @@ On this iteration we write the part of Personal Details using: model, view and c
 * Personal Details view layer: 10 points
 * Personal Details controller layer: 15 points
 * Personal Details model layer: 5 points
+
 
 
 
