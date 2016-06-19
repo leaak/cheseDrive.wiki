@@ -4,11 +4,10 @@
 
 
 
+## Iteration Goal
 
 In this Iteration we work on the part of "ask for travel"
-
-
-<img src="http://www.myg.co.il/uploads/phpHd46VR.png">
+when the user want to join to travel somewhere, he enter to ask for travel screen, fill some fields and the system gives him all the travel that match to his request.
 
 
 **The XML DataBase:**
