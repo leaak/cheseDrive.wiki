@@ -75,6 +75,10 @@ create the xml DB, write queries to insert data into the DB, write client side i
 * suggest travel model layer: 5 points
 
 
+**Tests**
+
+we made tests that we entered suggestions of travels and saw that the suggestions came into the DB.
+
 
 
 
