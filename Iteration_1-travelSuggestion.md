@@ -6,6 +6,7 @@
 
 ## Iteration Goal:
 In this Iteration we work on the part of "travel suggestion"
+in this screen the user can suggest a travel, we work on the GUI, the DB, server side and client side. 
 
 
 <img src="http://www.myg.co.il/uploads/phpHd46VR.png">
@@ -62,6 +63,8 @@ Rivki R
 **Implmentation:**
 
 On this iteration we write the part of suggest a travel using: model, view and controller layers
+create the xml DB, write queries to insert data into the DB, write client side in javascript language - treat in button evevnts.
+
 
 
 **Acomplished points:**
@@ -76,6 +79,6 @@ On this iteration we write the part of suggest a travel using: model, view and c
 
 
 **Next iteration:**
-in the next iteration we will work on ask for travel screen
+in the next iteration we will work on "ask for travel" screen
 
 [Iteration_2 - Ask for travel](https://github.com/leaak/cheseDrive/wiki/Iteration_2-AskForTravel)
