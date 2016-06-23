@@ -19,4 +19,4 @@ our completed product very usefull smartphone application that maintains rides t
 ***
 <h3> Project Presentation </h3>
 
-[summary presentation](https://docs.google.com/presentation/d/1Uk9sy4MqexFpdAQ6RCMp8j0_QMppH8qRLcXbtijkgPg/edit#slide=id.p4)
+[summary presentation](https://www.dropbox.com/home?preview=CheseDrive.pptx)
