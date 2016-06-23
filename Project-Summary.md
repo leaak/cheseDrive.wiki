@@ -2,8 +2,10 @@
 
 ##  team work
 ***
-We had to work very hard with the github , it was difficult to find a suitable time for everyone because of that we all work . It was necessary to take into account the staff member with a disability and get on with things that were not planned . In addition it was necessary to learn a new language .
-Synchronization distribution was difficult tasks of the team members .
+We had to work very hard with the github , and share the work between all the team members.
+but we tried to do it fairly and take into account each team member's capabilities and limitations.
+at the end - we all enjoyed having a project that we all have part in!
+
 
 ## Angular and MVC technologies
 ***
